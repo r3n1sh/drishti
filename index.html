@@ -355,14 +355,14 @@ td.n,th.n{text-align:right;font-family:var(--f-mono);font-variant-numeric:tabula
 
   <aside class="ov drawer" id="drawer">
     <div class="tabs" role="tablist">
-      <button type="button" role="tab" data-t="dossier" aria-selected="true">Dossier</button>
-      <button type="button" role="tab" data-t="signals" aria-selected="false">Signals <span class="num" id="sigCount"></span></button>
+      <button type="button" role="tab" data-t="dossier" aria-selected="false">Dossier</button>
+      <button type="button" role="tab" data-t="signals" aria-selected="true">Signals <span class="num" id="sigCount"></span></button>
       <button type="button" role="tab" data-t="brief" aria-selected="false">Brief</button>
       <button type="button" role="tab" data-t="places" aria-selected="false">Places</button>
       <button type="button" role="tab" data-t="compare" aria-selected="false">Compare</button>
     </div>
-    <div class="tabpane" id="pane-dossier" role="tabpanel"></div>
-    <div class="tabpane" id="pane-signals" role="tabpanel" hidden>
+    <div class="tabpane" id="pane-dossier" role="tabpanel" hidden></div>
+    <div class="tabpane" id="pane-signals" role="tabpanel">
       <div class="row" style="margin-bottom:8px"><span class="note" id="streamCount"></span><button class="iconbtn" id="streamBtn" type="button" aria-pressed="true">Pause</button></div>
       <input class="search" id="q" type="search" placeholder="Search signals, states, sources">
       <div class="filters" id="filters" role="group" aria-label="Signal domains"></div>
